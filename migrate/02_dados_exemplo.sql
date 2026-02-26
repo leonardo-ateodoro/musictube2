@@ -1,4 +1,4 @@
-USE MusicTube;
+	USE MusicTube;
 
 INSERT INTO `musictube`.`genero`
 (`nome`,

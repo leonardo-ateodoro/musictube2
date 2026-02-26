@@ -6,7 +6,7 @@ def recuperar_musicas():
     conexao, cursor = conectar()
 
     #executando a consulta
-    cursor.execute("SELECT codigo, cantor, duracao, nome, url_imagem, nome_genero FROM musica;")
+    cursor.execute("SELECT codigo, cantor, duracao, nome, url_imagem, nome_genero,ativo FROM musica;")
 
     #recuperando os dados
     musicas = cursor.fetchall()
